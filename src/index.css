@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+html, body{
+  @apply bg-white text-black min-h-screen;
+}
+
